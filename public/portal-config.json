@@ -1,0 +1,27 @@
+{
+  "institutionName": "Njoro Technical Training Institute",
+  "motto": "Technology and Innovations at Best",
+  "logoUrl": "assets/njoro-logo.png",
+  "year": 2026,
+  "appearance": {
+    "primaryColor": "#174a91",
+    "secondaryColor": "#a70d27",
+    "navyColor": "#061733",
+    "navy2Color": "#071f47"
+  },
+  "links": {
+    "admissions": "/public/check-status",
+    "admissionLetter": "/public/fee-clearance",
+    "courses": "/public/biometric-enrolment",
+    "studentPortal": "/public/entry-history",
+    "support": "/public/support-ticket",
+    "signup": null
+  },
+  "auth": {
+    "mode": "form-post",
+    "loginUrl": "/login",
+    "resetUrl": "/forgot-password",
+    "successRedirect": "/dashboard",
+    "antiforgeryFieldName": "_token"
+  }
+}

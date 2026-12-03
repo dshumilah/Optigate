@@ -1,0 +1,21 @@
+{
+  "institutionName": "Njoro Technical Training Institute",
+  "motto": "Technology and Innovations at Best",
+  "logoUrl": "assets/njoro-logo.png",
+  "year": 2026,
+  "links": {
+    "admissions": null,
+    "admissionLetter": null,
+    "courses": null,
+    "studentPortal": null,
+    "support": null,
+    "signup": null
+  },
+  "auth": {
+    "mode": "unconfigured",
+    "loginUrl": null,
+    "resetUrl": null,
+    "successRedirect": null,
+    "antiforgeryFieldName": "__RequestVerificationToken"
+  }
+}

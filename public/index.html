@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#061b43" />
+<title>OptiGate | Ultimate Control System</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><span></span><span></span></div>
+<main class="site">
+  <div class="shell" id="shell">
+    <section class="intro" aria-label="OptiGate features">
+      <div class="brand"><img class="logo" src="assets/optigate-logo.png" alt="OptiGate globe logo"/><div class="brand-type"><span>Opti<span class="red">Gate</span></span><small>ULTIMATE CONTROL SYSTEM</small></div></div>
+      <div class="intro-text"><span class="eyebrow">Secure. Connected. In control.</span><h1>Smarter access.<br />Stronger security.</h1><p>Manage every entry with confidence, all in one place.</p></div>
+      <div class="features">
+        <div class="feature"><span class="ico" data-icon="gate"></span><strong>Access Control</strong><small>Gate permissions</small></div>
+        <div class="feature"><span class="ico" data-icon="fingerprint"></span><strong>Biometric Login</strong><small>Identity verification</small></div>
+        <div class="feature"><span class="ico" data-icon="clipboard"></span><strong>Visitor Logs</strong><small>Entry records</small></div>
+        <div class="feature"><span class="ico" data-icon="users"></span><strong>Attendance Sync</strong><small>ERP integration</small></div>
+        <div class="feature"><span class="ico" data-icon="shield"></span><strong>Alerts & Security</strong><small>Live monitoring</small></div>
+        <div class="feature"><span class="ico" data-icon="settings"></span><strong>Admin Control</strong><small>Roles & reports</small></div>
+      </div>
+      <div class="intro-bottom"><span class="live-dot"></span> One secure access platform</div>
+    </section>
+    <section class="access" aria-label="Account access">
+      <div class="curve" aria-hidden="true"></div>
+      <div class="access-inner">
+        <div class="form-stage" id="formStage">
+          <section class="form-panel is-active" id="loginPanel" aria-labelledby="loginTitle">
+            <div class="form-heading"><span class="accent"></span><div><h2 id="loginTitle">Welcome back</h2><p>Sign in to your OptiGate account</p></div></div>
+            <form id="loginForm" method="post" action="/Account/Login" autocomplete="on">
+              <!-- For ASP.NET Core Razor, insert @Html.AntiForgeryToken() inside this form if your endpoint requires it. -->
+              <label for="username">Username or email</label><div class="input-wrap"><span data-icon="user" class="input-ico"></span><input id="username" name="UserNameOrEmailAddress" type="text" placeholder="Enter your username or email" autocomplete="username" required /></div>
+              <label for="password">Password</label><div class="input-wrap"><span data-icon="lock" class="input-ico"></span><input id="password" name="Password" type="password" placeholder="Enter your password" autocomplete="current-password" required /><button class="reveal" type="button" id="togglePassword" aria-label="Show password" aria-pressed="false"><span data-icon="eye"></span></button></div>
+              <div class="options"><label class="remember"><input name="RememberMe" type="checkbox" value="true" /> Remember me</label><button type="button" class="text-action" id="forgotBtn">Forgot password?</button></div>
+              <button class="submit" type="submit" id="loginSubmit"><span class="submit-label">Sign in</span><span class="arrow" aria-hidden="true">→</span><span class="spinner" aria-hidden="true"></span></button>
+              <p class="form-status" id="loginStatus" aria-live="polite"></p>
+            </form>
+          </section>
+          <section class="form-panel" id="resetPanel" aria-labelledby="resetTitle" aria-hidden="true" inert>
+            <div class="form-heading"><span class="accent"></span><div><h2 id="resetTitle">Reset password</h2><p>Enter your email to receive recovery instructions</p></div></div>
+            <form id="resetForm" method="post" action="/Account/ForgotPassword" autocomplete="on">
+              <!-- Use your existing ABP reset endpoint and antiforgery token when integrating with Razor. -->
+              <label for="resetEmail">Email address</label><div class="input-wrap"><span data-icon="mail" class="input-ico"></span><input type="email" id="resetEmail" name="EmailAddress" placeholder="Enter your email address" autocomplete="email" required /></div>
+              <button class="submit" type="submit" id="resetSubmit"><span class="submit-label">Send reset link</span><span class="arrow" aria-hidden="true">→</span><span class="spinner" aria-hidden="true"></span></button>
+              <p class="form-status" id="resetStatus" aria-live="polite"></p>
+              <button type="button" class="back" id="backBtn"><span aria-hidden="true">←</span> Back to sign in</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer>© 2026 OptiGate · Ultimate Control System <span class="separator">|</span> Powered by Optimum ERP Systems</footer>
+</main>
+</body>
+</html>
